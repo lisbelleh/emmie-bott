@@ -1,0 +1,17 @@
+{
+  "name": "emmie-wolf-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "wolf.js": "3.0.0-beta4",
+    "axios": "1.7.9"
+  }
+}
